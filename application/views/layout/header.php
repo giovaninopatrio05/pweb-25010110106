@@ -13,6 +13,10 @@
     <nav class="app-header navbar navbar-expand bg-body">
         <div class="container-fluid">
             <a class="nav-link" data-lte-toggle="sidebar" href="#" role="button"><i class="bi bi-list"></i></a>
+            <div class="ms-auto">
+            <span class="me-3"><?= html_escape($this->session->userdata('user_name')) ?></span>
+            <a href="<?= site_url('auth/logout') ?>" class="btn btn-outline-danger btn-sm">Logout</a>
+</div>
         </div>
     </nav>
 
