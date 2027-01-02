@@ -34,3 +34,15 @@
     overflow: hidden;
     border-radius: 50%;
 }
+
+
+.app-sidebar .sidebar-menu .nav-link {
+    display: flex !important;
+    align-items: center !important;
+    gap: .5rem;
+}
+
+.app-sidebar .sidebar-menu .nav-link p {
+    margin: 0 !important;
+    line-height: 1.5;
+}

@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Dec 31, 2026 at 03:17 AM
+-- Generation Time: Jan 02, 2027 at 04:23 AM
 -- Server version: 8.0.30
 -- PHP Version: 8.3.30
 
@@ -64,6 +64,22 @@ CREATE TABLE `produk` (
   `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
+--
+-- Dumping data for table `produk`
+--
+
+INSERT INTO `produk` (`produk_id`, `kategori_id`, `produk_kode`, `produk_name`, `produk_harga`, `produk_stok`, `produk_kondisi`, `produk_deskripsi`, `produk_gambar`, `produk_status`, `created_at`) VALUES
+(2, 2, '12331', 'gula', 7, 11, 'baru', 'kmwpsdds', 'a5d968845cfe0a75ac1a5fa220b9e5c3.jpg', 0, '2027-01-02 03:38:59'),
+(3, 4, 'R001', 'Roti 0', 20000, 20, 'baru', '<p>roti o varian ubi ungu</p>', 'cd7bee02e5f03886833000a55de951f2.jpg', 1, '2027-01-02 03:52:27'),
+(4, 3, 'O1010', 'Opak-Opak', 5000, 10, 'baru', '<p>Opak Opak makanan instan khas desa ambung&nbsp;</p>', '490f58eee97fe7cee6066a8851a6ecab.jpg', 1, '2027-01-02 03:53:49'),
+(5, 4, 'K001', 'Kue campur', 1000, 10, 'baru', '<p>Kue lezat dan bergizi</p>', '8f9940018bd48dab40e6d19e2b6900f5.jpg', 1, '2027-01-02 03:56:20'),
+(6, 4, 'K002', 'Kue Ultah', 50000, 10, 'baru', '<p>Kue ultah khusus buat si kiting dari tengah atau ifan satrio</p>', '11c9d65cef1ace758adee44a814fcda8.jpg', 1, '2027-01-02 03:59:49'),
+(7, 2, 'E001', 'Es cendol', 10000, 5, 'baru', '<p>Es Cendol lezat dan bergizi</p>', '7af2d7eb2771ec62b847480b2e2d1f19.jpg', 1, '2027-01-02 04:02:46'),
+(8, 3, 'M001', 'Mie Instan', 3000, 10, 'baru', '<p>Makanan Instan uhuy</p>', 'bd9678d1342392fef862d0a44eb66fe2.jpg', 1, '2027-01-02 04:04:05'),
+(9, 1, 'R002', 'Kripik icikiwir', 5000, 10, 'baru', '<p>Makanan khas ngawi</p>', '2c6aa853878697766a29f600967c9adc.jpg', 1, '2027-01-02 04:06:35'),
+(10, 4, 'P001', 'Roti', 1000, 20, 'baru', '<p>Roti</p>', NULL, 1, '2027-01-02 04:07:16'),
+(11, 2, '009', 'es dawet', 1000, 10, 'bekas', '<p>es dawet</p>', NULL, 0, '2027-01-02 04:07:55');
+
 -- --------------------------------------------------------
 
 --
@@ -119,13 +135,13 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT for table `kategori`
 --
 ALTER TABLE `kategori`
-  MODIFY `kategori_id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
+  MODIFY `kategori_id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
 
 --
 -- AUTO_INCREMENT for table `produk`
 --
 ALTER TABLE `produk`
-  MODIFY `produk_id` int NOT NULL AUTO_INCREMENT;
+  MODIFY `produk_id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
 
 --
 -- AUTO_INCREMENT for table `users`

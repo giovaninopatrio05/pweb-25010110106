@@ -33,6 +33,11 @@
         <i class="nav-icon bi bi-tags"></i><p>Kategori</p>
     </a>
 </li>
+<li class="nav-item">
+    <a href="<?= site_url('produk') ?>" class="nav-link">
+        <i class="nav-icon bi bi-box-seam"></i><p>Produk</p>
+    </a>
+</li>
             </nav>
         </div>
     </aside>
