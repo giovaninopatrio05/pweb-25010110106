@@ -28,6 +28,11 @@
             <nav class="mt-2">
                 <ul class="nav sidebar-menu flex-column">
                 </ul>
+                <li class="nav-item">
+    <a href="<?= site_url('kategori') ?>" class="nav-link">
+        <i class="nav-icon bi bi-tags"></i><p>Kategori</p>
+    </a>
+</li>
             </nav>
         </div>
     </aside>
