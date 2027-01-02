@@ -46,16 +46,17 @@ Satu kategori punya banyak produk (1 : N). Kolom `produk.kategori_id` adalah for
 ![Konfirmasi hapus](docs/6-hapus.png)
 
 ## Tabel Uji Fungsi
+## Tabel Uji Fungsi
 | No | Skenario | Hasil yang diharapkan | Hasil |
 |---|---|---|---|
-| 1 | Login dengan password salah | Muncul "Email atau password salah." | |
-| 2 | Login dengan akun benar | Masuk ke halaman kategori | |
-| 3 | Buka /kategori setelah logout | Diarahkan ke login | |
-| 4 | Tambah kategori bernama kembar | Ditolak | |
-| 5 | Hapus kategori yang punya produk | Ditolak, jumlah produk disebut | |
-| 6 | Buka /kategori/delete/1 di address bar | Halaman 404 | |
-| 7 | Tambah produk dengan kode kembar | Ditolak | |
-| 8 | Pilih file PDF sebagai gambar | Ditolak | |
-| 9 | Tambah produk dengan harga 0 | Ditolak | |
-| 10 | Ubah produk tanpa memilih gambar | Gambar lama tetap dipakai | |
-| 11 | Hapus produk bergambar | Data dan file gambar terhapus | |
+| 1 | Login dengan password salah | Muncul "Email atau password salah." | Sesuai |
+| 2 | Login dengan akun benar | Masuk ke halaman kategori | Sesuai |
+| 3 | Buka /kategori setelah logout | Diarahkan ke login | Sesuai |
+| 4 | Tambah kategori bernama kembar | Ditolak | Sesuai |
+| 5 | Hapus kategori yang punya produk | Ditolak, jumlah produk disebut | Sesuai |
+| 6 | Buka /kategori/delete/1 di address bar | Halaman 404 | Sesuai |
+| 7 | Tambah produk dengan kode kembar | Ditolak | Sesuai |
+| 8 | Pilih file PDF sebagai gambar | Ditolak | Sesuai |
+| 9 | Tambah produk dengan harga 0 | Ditolak | Sesuai |
+| 10 | Ubah produk tanpa memilih gambar | Gambar lama tetap dipakai | Sesuai |
+| 11 | Hapus produk bergambar | Data dan file gambar terhapus | Sesuai |

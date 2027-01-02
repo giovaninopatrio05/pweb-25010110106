@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Jan 02, 2027 at 04:23 AM
+-- Generation Time: Jan 02, 2027 at 09:43 AM
 -- Server version: 8.0.30
 -- PHP Version: 8.3.30
 
@@ -69,7 +69,7 @@ CREATE TABLE `produk` (
 --
 
 INSERT INTO `produk` (`produk_id`, `kategori_id`, `produk_kode`, `produk_name`, `produk_harga`, `produk_stok`, `produk_kondisi`, `produk_deskripsi`, `produk_gambar`, `produk_status`, `created_at`) VALUES
-(2, 2, '12331', 'gula', 7, 11, 'baru', 'kmwpsdds', 'a5d968845cfe0a75ac1a5fa220b9e5c3.jpg', 0, '2027-01-02 03:38:59'),
+(2, 2, '12331', 'gula', 7, 11, 'baru', '<b>sfjnsfjosnfs</b>', 'a5d968845cfe0a75ac1a5fa220b9e5c3.jpg', 0, '2027-01-02 03:38:59'),
 (3, 4, 'R001', 'Roti 0', 20000, 20, 'baru', '<p>roti o varian ubi ungu</p>', 'cd7bee02e5f03886833000a55de951f2.jpg', 1, '2027-01-02 03:52:27'),
 (4, 3, 'O1010', 'Opak-Opak', 5000, 10, 'baru', '<p>Opak Opak makanan instan khas desa ambung&nbsp;</p>', '490f58eee97fe7cee6066a8851a6ecab.jpg', 1, '2027-01-02 03:53:49'),
 (5, 4, 'K001', 'Kue campur', 1000, 10, 'baru', '<p>Kue lezat dan bergizi</p>', '8f9940018bd48dab40e6d19e2b6900f5.jpg', 1, '2027-01-02 03:56:20'),
