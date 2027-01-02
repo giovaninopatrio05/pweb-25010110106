@@ -27,7 +27,7 @@
         <div class="sidebar-wrapper">
             <nav class="mt-2">
                 <ul class="nav sidebar-menu flex-column">
-                </ul>
+                
                 <li class="nav-item">
     <a href="<?= site_url('kategori') ?>" class="nav-link">
         <i class="nav-icon bi bi-tags"></i><p>Kategori</p>
@@ -38,6 +38,7 @@
         <i class="nav-icon bi bi-box-seam"></i><p>Produk</p>
     </a>
 </li>
+</ul>
             </nav>
         </div>
     </aside>
